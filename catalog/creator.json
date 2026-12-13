@@ -1,0 +1,11 @@
+{
+  "id": "miciodev",
+  "name": "MicioDev",
+  "platform_accounts": [
+    {
+      "platform": "youtube",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI"
+    }
+  ],
+  "schema_version": 1
+}

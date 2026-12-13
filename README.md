@@ -6,12 +6,12 @@ There is no long-running server to start in this repository. The workflow is loc
 
 ## Repository layout
 
-- `sources/playlist.json`: exact 24 video IDs, titles, URLs, topics, and evidence status as a plain JSON array.
-- `distillations/course-map.md`: initial course map, with evidence boundaries stated explicitly.
-- `distillations/videos/`: per-video distillation notes from the template (local captions, pending human verification).
-- `distillations/glossary.md`: course terminology verified against official docs.
+- `courses/laravel-13-vue-3/sources/playlist.json`: exact 24 video IDs, titles, URLs, topics, and evidence status as a plain JSON array.
+- `courses/laravel-13-vue-3/course-map.md`: initial course map, with evidence boundaries stated explicitly.
+- `courses/laravel-13-vue-3/lessons/`: per-video distillation notes from the template (local captions, pending human verification).
+- `courses/laravel-13-vue-3/knowledge/glossary.md`: course terminology verified against official docs.
 - `distillations/references.md`: prior art integrated into the pipeline (yt-dlp, Whisper/WhisperX, W3C PROV) with adopted/deferred decisions.
-- `distillations/practices.md`: practices supported by public playlist metadata and linked FreelanceDesk repository conventions.
+- `courses/laravel-13-vue-3/knowledge/practices.md`: practices supported by public playlist metadata and linked FreelanceDesk repository conventions.
 - `templates/video-distillation.md`: template for future per-video notes.
 - `raw/`, `private/`, `transcripts/`, and `audio/`: local-only locations for source artifacts; all are ignored by Git.
 
@@ -92,7 +92,7 @@ python3 - <<'PY'
 import json
 from pathlib import Path
 
-entries = json.loads(Path("sources/playlist.json").read_text(encoding="utf-8"))
+entries = json.loads(Path("courses/laravel-13-vue-3/sources/playlist.json").read_text(encoding="utf-8"))
 assert len(entries) == 24
 manifest = {
     "source_url": entries[0]["source"],
@@ -117,7 +117,7 @@ New-Item -ItemType Directory -Force private | Out-Null
 import json
 from pathlib import Path
 
-entries = json.loads(Path("sources/playlist.json").read_text(encoding="utf-8"))
+entries = json.loads(Path("courses/laravel-13-vue-3/sources/playlist.json").read_text(encoding="utf-8"))
 assert len(entries) == 24
 manifest = {
     "source_url": entries[0]["source"],
@@ -181,7 +181,7 @@ Path(f"transcripts/{video_id}.json").write_text(
 PY
 ```
 
-Do not run that installation in the dependency-free toolkit environment if you want to keep it minimal; use the isolated environment described in the toolkit quickstart. Replace `<VIDEO_ID>` with one ID from `sources/playlist.json`. The command assumes the audio was obtained lawfully and is already local; this repository does not download it.
+Do not run that installation in the dependency-free toolkit environment if you want to keep it minimal; use the isolated environment described in the toolkit quickstart. Replace `<VIDEO_ID>` with one ID from `courses/laravel-13-vue-3/sources/playlist.json`. The command assumes the audio was obtained lawfully and is already local; this repository does not download it.
 
 PowerShell transcription variant, after activating the optional environment:
 
@@ -235,7 +235,7 @@ micio-distill render transcripts/<VIDEO_ID>.json --output transcripts/<VIDEO_ID>
 Only after checking the transcript and provenance, create a note from the existing template:
 
 ```sh
-cp templates/video-distillation.md distillations/<VIDEO_ID>.md
+cp templates/video-distillation.md courses/laravel-13-vue-3/lessons/<VIDEO_ID>.md
 ```
 
 PowerShell:
@@ -251,7 +251,7 @@ Fill in the exact video metadata, retrieval details, timestamps, confidence, ver
 From the course repository:
 
 ```sh
-python3 -m json.tool sources/playlist.json >/dev/null
+python3 -m json.tool courses/laravel-13-vue-3/sources/playlist.json >/dev/null
 python3 -m media_distill validate private/playlist-manifest.json
 python3 -m unittest discover -s ../media-distillation-toolkit/tests -v
 git status --short
@@ -261,7 +261,7 @@ git diff --check
 PowerShell:
 
 ```powershell
-py -m json.tool sources/playlist.json | Out-Null
+py -m json.tool courses/laravel-13-vue-3/sources/playlist.json | Out-Null
 py -m media_distill validate private\playlist-manifest.json
 py -m unittest discover -s ..\media-distillation-toolkit\tests -v
 git status --short
@@ -269,6 +269,23 @@ git diff --check
 ```
 
 Inspect the rendered Markdown and `git status` before proposing any repository change. Private artifacts should remain untracked and ignored.
+
+## Creator knowledge base (multi-course)
+
+This repository is the MicioDev creator knowledge base. It can hold multiple
+independent courses, playlists and standalone videos next to reusable
+cross-course knowledge:
+
+- `catalog/` — creator, courses and sources contracts (24 entries preserved)
+- `courses/laravel-13-vue-3/` — course config, index and progress
+- `knowledge/` — cross-course concepts, patterns, practices, antipatterns,
+  troubleshooting and glossary (see `knowledge/INDEX.md`)
+- `standalone/videos/` — videos outside any course
+- `courses/laravel-13-vue-3/` — course lessons, course map, practices and glossary
+  (canonical until the operator-authorized rename; see `MIGRATION.md`)
+
+The generic toolkit (`media-distillation-toolkit`) stays creator-agnostic:
+all creator/course specifics live in `courses/<course>/course.json`.
 
 ## Evidence boundary
 

@@ -1,0 +1,16 @@
+{
+  "broken_links": [],
+  "catalog_sources": 24,
+  "course_id": "laravel-13-vue-3",
+  "entries_after": 24,
+  "entries_before": 24,
+  "extra_ids": [],
+  "links_checked": 55,
+  "memberships": 24,
+  "metadata_mismatches": [],
+  "migrated_at": "2026-12-13",
+  "missing_ids": [],
+  "notes_moved": 24,
+  "schema_version": 1,
+  "status": "PASS"
+}

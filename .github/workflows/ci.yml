@@ -1,0 +1,55 @@
+name: CI
+# Wave-3 publication-safety rework: GitHub-hosted CI never acquires media,
+# never needs YouTube session cookies, and never pushes. Acquisition and
+# processing are local-first (Pinchflat -> TrueNAS -> local processing ->
+# reviewed PR). This workflow only validates committed fixtures/layout
+# against a pinned, immutable toolkit revision.
+on:
+  push:
+    branches: [dev, master, "feat/**"]
+  pull_request:
+    branches: [dev]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # Immutable toolkit revision: PR #34 head, merged into toolkit dev
+      # (merge commit 0c97e4edf21e29012524a6c6f7d1cc361e800f89). Updated only
+      # by reviewed commits that also re-run this workflow.
+      TOOLKIT_REF: 55d5f418ed423a6fc4991b9dfb5fdb0b3fc77523
+    steps:
+      - name: Check out docs repository
+        uses: actions/checkout@v4
+        with:
+          path: docs
+      - name: Check out pinned toolkit
+        uses: actions/checkout@v4
+        with:
+          repository: darkrei08/media-distillation-toolkit
+          ref: ${{ env.TOOLKIT_REF }}
+          path: toolkit
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install pinned toolkit wheel contents
+        run: python3 -m pip install --disable-pip-version-check ./toolkit
+      - name: Validate course repository layout and links
+        working-directory: docs
+        run: python3 scripts/validate-course-repo.py
+      - name: Run toolkit test suite against pinned revision
+        working-directory: toolkit
+        run: python3 -m unittest discover tests
+      - name: Doctor smoke test (JSON report; host tools optional on runners)
+        run: |
+          media-distill doctor > doctor.json || true
+          python3 -c "import json; d=json.load(open('doctor.json')); assert 'ffmpeg' in d and 'ffprobe' in d, d"

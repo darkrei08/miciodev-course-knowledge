@@ -1,0 +1,13 @@
+{
+  "courses": [
+    {
+      "config": "courses/laravel-13-vue-3/course.json",
+      "creator_id": "miciodev",
+      "id": "laravel-13-vue-3",
+      "playlist_id": "PLHG2hvLRbYZI",
+      "playlist_url": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "title": "Laravel 13 + Vue 3 da ZERO"
+    }
+  ],
+  "schema_version": 1
+}
