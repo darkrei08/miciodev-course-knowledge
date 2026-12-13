@@ -1,0 +1,439 @@
+{
+  "memberships": [
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 1,
+      "source_key": "youtube:Ms1jNmZYngQ"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 2,
+      "source_key": "youtube:RM02ecHr-K8"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 3,
+      "source_key": "youtube:eh7ud3lZekw"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 4,
+      "source_key": "youtube:QYGMMaBhA3M"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 5,
+      "source_key": "youtube:-JDAc6m4IQI"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 6,
+      "source_key": "youtube:UVdI2hTRPw8"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 7,
+      "source_key": "youtube:3Dpim5Vk9sY"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 8,
+      "source_key": "youtube:ciMmwi4gnnc"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 9,
+      "source_key": "youtube:fxhOFTLCWCg"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 10,
+      "source_key": "youtube:sARWP3eIlgA"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 11,
+      "source_key": "youtube:StJRKILhPIE"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 12,
+      "source_key": "youtube:EB3MgTZ4Sfs"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 13,
+      "source_key": "youtube:LwX3Qai9DMY"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 14,
+      "source_key": "youtube:Wb6hlQIXyhg"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 15,
+      "source_key": "youtube:ITNko0TqbyM"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 16,
+      "source_key": "youtube:sYqrhv2SNo0"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 17,
+      "source_key": "youtube:HGebc9wPdJA"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 18,
+      "source_key": "youtube:JlT4_V6Me5o"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 19,
+      "source_key": "youtube:ppPMS0bDEL4"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 20,
+      "source_key": "youtube:iXM52corgFs"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 21,
+      "source_key": "youtube:KefMiEEONiA"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 22,
+      "source_key": "youtube:kLE6NQ_j3vo"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 23,
+      "source_key": "youtube:51Nr9YOAXdg"
+    },
+    {
+      "course_id": "laravel-13-vue-3",
+      "position": 24,
+      "source_key": "youtube:3CODGjWy6x4"
+    }
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "evidence_status": "metadata-verified",
+      "id": "Ms1jNmZYngQ",
+      "key": "youtube:Ms1jNmZYngQ",
+      "platform": "youtube",
+      "platform_id": "Ms1jNmZYngQ",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Laravel 13 + Vue 3 da ZERO: iniziamo un progetto REALE | Corso #01",
+      "topic": "foundations/architecture",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=Ms1jNmZYngQ"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "RM02ecHr-K8",
+      "key": "youtube:RM02ecHr-K8",
+      "platform": "youtube",
+      "platform_id": "RM02ecHr-K8",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Come funziona Laravel? Route → Controller → JSON | Corso #02",
+      "topic": "HTTP/API flow",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=RM02ecHr-K8"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "eh7ud3lZekw",
+      "key": "youtube:eh7ud3lZekw",
+      "platform": "youtube",
+      "platform_id": "eh7ud3lZekw",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Database Laravel 13: Migration, Model ed Eloquent | Corso #03",
+      "topic": "database/Eloquent",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=eh7ud3lZekw"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "QYGMMaBhA3M",
+      "key": "youtube:QYGMMaBhA3M",
+      "platform": "youtube",
+      "platform_id": "QYGMMaBhA3M",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "CRUD REST fatto BENE: FormRequest + API Resource | Laravel #04",
+      "topic": "validation/API resources",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=QYGMMaBhA3M"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "-JDAc6m4IQI",
+      "key": "youtube:-JDAc6m4IQI",
+      "platform": "youtube",
+      "platform_id": "-JDAc6m4IQI",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Laravel Sanctum: autenticazione SPA spiegata BENE | Corso #05",
+      "topic": "SPA auth",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=-JDAc6m4IQI"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "UVdI2hTRPw8",
+      "key": "youtube:UVdI2hTRPw8",
+      "platform": "youtube",
+      "platform_id": "UVdI2hTRPw8",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Login, Register e Logout con FormRequest | Laravel 13 #06",
+      "topic": "auth flow",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=UVdI2hTRPw8"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "3Dpim5Vk9sY",
+      "key": "youtube:3Dpim5Vk9sY",
+      "platform": "youtube",
+      "platform_id": "3Dpim5Vk9sY",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "BUG: ogni utente vede i clienti degli altri! Ownership | #07",
+      "topic": "ownership/data isolation",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=3Dpim5Vk9sY"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "ciMmwi4gnnc",
+      "key": "youtube:ciMmwi4gnnc",
+      "platform": "youtube",
+      "platform_id": "ciMmwi4gnnc",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Laravel Policies: Authentication ≠ Authorization | Corso #08",
+      "topic": "authorization",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=ciMmwi4gnnc"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "fxhOFTLCWCg",
+      "key": "youtube:fxhOFTLCWCg",
+      "platform": "youtube",
+      "platform_id": "fxhOFTLCWCg",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Relazioni Eloquent + PHP Enum + Casting | Laravel 13 #09",
+      "topic": "relations/enums/casting",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=fxhOFTLCWCg"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "sARWP3eIlgA",
+      "key": "youtube:sARWP3eIlgA",
+      "platform": "youtube",
+      "platform_id": "sARWP3eIlgA",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Colleghiamo Vue 3 a Laravel: Axios + Pinia + Sanctum | #10",
+      "topic": "frontend/backend integration",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=sARWP3eIlgA"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "StJRKILhPIE",
+      "key": "youtube:StJRKILhPIE",
+      "platform": "youtube",
+      "platform_id": "StJRKILhPIE",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Login e Registrazione Vue 3 + Route Guard | Laravel #11",
+      "topic": "frontend auth/route guards",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=StJRKILhPIE"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "EB3MgTZ4Sfs",
+      "key": "youtube:EB3MgTZ4Sfs",
+      "platform": "youtube",
+      "platform_id": "EB3MgTZ4Sfs",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "CRUD Full Stack con Vue 3 + Laravel 13 | Corso #12",
+      "topic": "full-stack CRUD",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=EB3MgTZ4Sfs"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "LwX3Qai9DMY",
+      "key": "youtube:LwX3Qai9DMY",
+      "platform": "youtube",
+      "platform_id": "LwX3Qai9DMY",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Lista progetti e API contract tipizzato in Vue 3 | #13",
+      "topic": "project listing/API contract",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=LwX3Qai9DMY"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "Wb6hlQIXyhg",
+      "key": "youtube:Wb6hlQIXyhg",
+      "platform": "youtube",
+      "platform_id": "Wb6hlQIXyhg",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Task e Nested Resources: relazioni Laravel più complesse | #14",
+      "topic": "nested resources",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=Wb6hlQIXyhg"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "ITNko0TqbyM",
+      "key": "youtube:ITNko0TqbyM",
+      "platform": "youtube",
+      "platform_id": "ITNko0TqbyM",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Costruiamo un TIME TRACKER + Service Layer | Laravel #15",
+      "topic": "service layer",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=ITNko0TqbyM"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "sYqrhv2SNo0",
+      "key": "youtube:sYqrhv2SNo0",
+      "platform": "youtube",
+      "platform_id": "sYqrhv2SNo0",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Gestiamo le SPESE: Money, Date e Ownership | Laravel #16",
+      "topic": "domain modeling/money",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=sYqrhv2SNo0"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "HGebc9wPdJA",
+      "key": "youtube:HGebc9wPdJA",
+      "platform": "youtube",
+      "platform_id": "HGebc9wPdJA",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Pagina progetto completa nel frontend | Vue #16b",
+      "topic": "project page frontend",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=HGebc9wPdJA"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "JlT4_V6Me5o",
+      "key": "youtube:JlT4_V6Me5o",
+      "platform": "youtube",
+      "platform_id": "JlT4_V6Me5o",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Dashboard: aggregazioni e derived data | FullStack #17",
+      "topic": "project development",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=JlT4_V6Me5o"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "ppPMS0bDEL4",
+      "key": "youtube:ppPMS0bDEL4",
+      "platform": "youtube",
+      "platform_id": "ppPMS0bDEL4",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Preventivi: array validation e DB transaction | Laravel #18",
+      "topic": "project development",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=ppPMS0bDEL4"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "iXM52corgFs",
+      "key": "youtube:iXM52corgFs",
+      "platform": "youtube",
+      "platform_id": "iXM52corgFs",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Costruiamo le FATTURE con Laravel 13 | Corso #19",
+      "topic": "project development",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=iXM52corgFs"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "KefMiEEONiA",
+      "key": "youtube:KefMiEEONiA",
+      "platform": "youtube",
+      "platform_id": "KefMiEEONiA",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Filtri, search, pagination e query scopes | Laravel #20",
+      "topic": "filters/pagination/query scopes",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=KefMiEEONiA"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "kLE6NQ_j3vo",
+      "key": "youtube:kLE6NQ_j3vo",
+      "platform": "youtube",
+      "platform_id": "kLE6NQ_j3vo",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Consolidamento routes in Laravel | Lesson #21",
+      "topic": "HTTP/API flow",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=kLE6NQ_j3vo"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "51Nr9YOAXdg",
+      "key": "youtube:51Nr9YOAXdg",
+      "platform": "youtube",
+      "platform_id": "51Nr9YOAXdg",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Feature Test in Laravel | Lesson #22",
+      "topic": "project development",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=51Nr9YOAXdg"
+    },
+    {
+      "evidence_status": "metadata-verified",
+      "id": "3CODGjWy6x4",
+      "key": "youtube:3CODGjWy6x4",
+      "platform": "youtube",
+      "platform_id": "3CODGjWy6x4",
+      "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+      "state": "discovered",
+      "title": "Quality gate frontend e backend | Lesson #23",
+      "topic": "quality gate",
+      "transcript_origin": "none",
+      "url": "https://www.youtube.com/watch?v=3CODGjWy6x4"
+    }
+  ]
+}

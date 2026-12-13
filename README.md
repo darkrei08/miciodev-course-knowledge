@@ -270,6 +270,23 @@ git diff --check
 
 Inspect the rendered Markdown and `git status` before proposing any repository change. Private artifacts should remain untracked and ignored.
 
+## Creator knowledge base (multi-course)
+
+This repository is the MicioDev creator knowledge base. It can hold multiple
+independent courses, playlists and standalone videos next to reusable
+cross-course knowledge:
+
+- `catalog/` — creator, courses and sources contracts (24 entries preserved)
+- `courses/laravel-13-vue-3/` — course config, index and progress
+- `knowledge/` — cross-course concepts, patterns, practices, antipatterns,
+  troubleshooting and glossary (see `knowledge/INDEX.md`)
+- `standalone/videos/` — videos outside any course
+- `distillations/` — legacy per-video notes, course map, practices and glossary
+  (canonical until the operator-authorized rename; see `MIGRATION.md`)
+
+The generic toolkit (`media-distillation-toolkit`) stays creator-agnostic:
+all creator/course specifics live in `courses/<course>/course.json`.
+
 ## Evidence boundary
 
 The currently committed material is metadata-derived or code-derived: playlist IDs, titles, URLs, topic grouping, and observations tied to the linked public repositories. It is not transcript-derived. A transcript-derived claim may be added only after a local transcript or caption source is recorded with provenance, timestamps, confidence, and human verification. See [`docs/transcription-workflow.md`](docs/transcription-workflow.md) and the toolkit's [`docs/asr-backends.md`](https://github.com/darkrei08/media-distillation-toolkit/blob/master/docs/asr-backends.md).
