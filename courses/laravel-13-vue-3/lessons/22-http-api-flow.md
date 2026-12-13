@@ -4,15 +4,15 @@
 
 - Video ID: `kLE6NQ_j3vo`
 - Video URL: `https://www.youtube.com/watch?v=kLE6NQ_j3vo`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/kLE6NQ_j3vo.it.srt`, sha256 `7a5007038a3c086c6aa2d769792c7525160f01608ee4295be294f2b4a264d13b`
-- Tool/model: `micio-distill subtitles+timed`, 606 timed records, transcript_timed_hash `4126103ce2ef2041...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/kLE6NQ_j3vo.it.srt`, sha256 `77fdd22077b68d32533367e984e8ff63dacad332e407cb27d42ba42a11648cd0`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 25 timed records, transcript_timed_hash `6a02c1cfcd0ed190...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,9 +21,9 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:01` | Chapter window 00:00:01-00:05:02, 254 timed segments (HTTP/API flow) | "Molto bene, ragazzacci. Oggi faremo una lezione proprio Flash per consolidare le" | `medium` | `pending` |
-| `00:05:02` | Chapter window 00:05:02-00:10:02, 252 timed segments (HTTP/API flow) | "Sanctum dove le avete dato le regole che deve rispettare per la parte di" | `medium` | `pending` |
-| `00:10:04` | Chapter window 00:10:04-00:12:01, 100 timed segments (HTTP/API flow) | "fatto che la index all'interno di task controller filtrerà automaticamente per" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (HTTP/API flow) | "Molto bene ragazzacci oggi faremo una lezione proprio flash per consolidare le rotte lato backhand non ve ne siete neanche accorti ma abbiamo praticam" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (HTTP/API flow) | "chiamo anche lui clients così anche poi il controller eccetera, anche il modello il controller eccetera, anche il modello il controller eccetera, anch" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:12:00, 5 timed segments (HTTP/API flow) | "proprio delle cartelle, invece di creare il pi.php mi creo qui una cartella il pi.php mi creo qui una cartella il pi.php mi creo qui una cartella chia" | `medium` | `pending` |
 
 ## Open questions
 

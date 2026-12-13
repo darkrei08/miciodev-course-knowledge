@@ -4,15 +4,15 @@
 
 - Video ID: `Wb6hlQIXyhg`
 - Video URL: `https://www.youtube.com/watch?v=Wb6hlQIXyhg`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/Wb6hlQIXyhg.it.srt`, sha256 `e1262c6e671dfe1bf140e65c49eff24eaee1020ed1e294527d35600ce52b8eb3`
-- Tool/model: `micio-distill subtitles+timed`, 664 timed records, transcript_timed_hash `4267dc6d218d44b9...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/Wb6hlQIXyhg.it.srt`, sha256 `93739a94d0649bbea3aeb2d7beca743e561964aabdc9969c11af0ac21ba733cf`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 29 timed records, transcript_timed_hash `14f5d9f907a73551...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,9 +21,9 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:02, 258 timed segments (nested resources) | "Andiamo avanti con il nostro progetto. Oggi è una lezione un pochino lunga ma" | `medium` | `pending` |
-| `00:05:02` | Chapter window 00:05:02-00:10:03, 212 timed segments (nested resources) | "potrebbero essere, no, i time entries, gli slot di lavorazione effettiva che" | `medium` | `pending` |
-| `00:10:03` | Chapter window 00:10:03-00:14:00, 194 timed segments (nested resources) | "all'interno sto creando un nuovo task, abbinandolo a project, quindi tramite" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (nested resources) | "molto molto bene ragazzi torniamo a bomba sulla nostra API Laravel andiamo avanti con il nostro progetto oggi è una lezione un pochino lunga ma legger" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (nested resources) | "Quindi vale sia per update che per store, possiamo lasciarla così oppure store, possiamo lasciarla così oppure store, possiamo lasciarla così oppure p" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:14:01, 9 timed segments (nested resources) | "mi servono più che altro avere i task di un singolo progetto quindi questa index qua ha questa particolarità in rispetto a quelle che abbiamo già fatt" | `medium` | `pending` |
 
 ## Open questions
 

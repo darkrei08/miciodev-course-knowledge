@@ -4,15 +4,15 @@
 
 - Video ID: `LwX3Qai9DMY`
 - Video URL: `https://www.youtube.com/watch?v=LwX3Qai9DMY`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/LwX3Qai9DMY.it.srt`, sha256 `34a5684bb54fda167922cdccd2c0323c373210d50a52a5c05dd9acfe29618723`
-- Tool/model: `micio-distill subtitles+timed`, 452 timed records, transcript_timed_hash `26b1ba3dfc03afb0...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/LwX3Qai9DMY.it.srt`, sha256 `cd2867b42ee238fcf985695b6f387916cd3b5e57527dbbc537e419cfd4b0c632`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 18 timed records, transcript_timed_hash `e93b4f8c4bd318d7...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,8 +21,8 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:04, 270 timed segments (project listing/API contract) | "Molto molto bene, ragazzacci. Ripartiamo con il nostro front-end. Oggi vedremo un" | `medium` | `pending` |
-| `00:05:04` | Chapter window 00:05:04-00:08:37, 182 timed segments (project listing/API contract) | "o in una option per ogni client da uno a cinque, con i loro name che stampiamo" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (project listing/API contract) | "la nostra funzionale che abbiamo sempre l'od che farà le liste in questo caso ne farà più di una, la lista dei progetti paginata e la lista dei client" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:08:37, 8 timed segments (project listing/API contract) | "come direte possiamo mettere anche textarea così come se fossero dei dei tag chiusi potremmo utilizzarli poi li trasformerà quando farà la build dell'" | `medium` | `pending` |
 
 ## Open questions
 

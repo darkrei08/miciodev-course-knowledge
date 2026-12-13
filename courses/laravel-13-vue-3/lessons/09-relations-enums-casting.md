@@ -4,15 +4,15 @@
 
 - Video ID: `fxhOFTLCWCg`
 - Video URL: `https://www.youtube.com/watch?v=fxhOFTLCWCg`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/fxhOFTLCWCg.it.srt`, sha256 `a8c84bb1e5634471f92725b7d2ff02d47b457c7323825a176497bd0496352e80`
-- Tool/model: `micio-distill subtitles+timed`, 2232 timed records, transcript_timed_hash `99304343df488ab6...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/fxhOFTLCWCg.it.srt`, sha256 `95ed59bd900d3642d19b928247e1dba84ecf913155732616effe06c5ebfdaa5f`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 83 timed records, transcript_timed_hash `ff1a1b2a390bac1c...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,15 +21,15 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:01` | Chapter window 00:00:01-00:05:02, 268 timed segments (relations/enums/casting) | "facciamo una lezione di ripasso, una lezione un po' lunghina, però è bene" | `medium` | `pending` |
-| `00:05:02` | Chapter window 00:05:02-00:10:03, 288 timed segments (relations/enums/casting) | "pochi, magari sono cinque, massimo dieci record di status per i progetti, diciamo" | `medium` | `pending` |
-| `00:10:03` | Chapter window 00:10:03-00:15:06, 268 timed segments (relations/enums/casting) | "raccomando, non fate ste cagnate, queste sono le male pratiche da non fare mai," | `medium` | `pending` |
-| `00:15:06` | Chapter window 00:15:06-00:20:06, 274 timed segments (relations/enums/casting) | "che ti sto passando o quello loggato che sarà quello di default, ok? Quindi qua" | `medium` | `pending` |
-| `00:20:06` | Chapter window 00:20:06-00:25:07, 278 timed segments (relations/enums/casting) | "costruire voi delle regole custom anche, custom rules si chiamano, quindi andate" | `medium` | `pending` |
-| `00:25:20` | Chapter window 00:25:20-00:30:20, 264 timed segments (relations/enums/casting) | "del quindi chi è lo user ID proprietario di questo progetto dobbiamo passare dai" | `medium` | `pending` |
-| `00:30:20` | Chapter window 00:30:20-00:35:21, 274 timed segments (relations/enums/casting) | "ricevere in input nella request nella query param, in questo caso una" | `medium` | `pending` |
-| `00:35:21` | Chapter window 00:35:21-00:40:22, 274 timed segments (relations/enums/casting) | "allora faccio il filtro con la resource. Questa è la maniera giusta di farlo." | `medium` | `pending` |
-| `00:40:22` | Chapter window 00:40:22-00:41:09, 44 timed segments (relations/enums/casting) | "e [sbuffare] quindi imparare comunque una base di un framework, soprattutto" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (relations/enums/casting) | "molto molto bene ragazzacci oggi facciamo una lezione di ripasso, una lezione un po' lunghina però è bene iniziare a ripassare un pochino i concetti c" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (relations/enums/casting) | "però come visualizzazione per esempio avrò una select voglio vedere poi le chiavi tradotte nella lingua in corso che c'ho sul fronte and di navigazion" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:15:00, 10 timed segments (relations/enums/casting) | "che vengono spezzettati quindi io ho delle piccole funzioni come questa qui che mi va a applicare un filtro di ricerca con il where per esempio in que" | `medium` | `pending` |
+| `00:15:00` | Chapter window 00:15:00-00:20:00, 10 timed segments (relations/enums/casting) | "meglio di status divise a virgola ok però anche lì ma la pratica perché nel giorno in cui devi aggiungere un altro status all'interno database anche s" | `medium` | `pending` |
+| `00:20:00` | Chapter window 00:20:00-00:25:00, 10 timed segments (relations/enums/casting) | "siccome le regole sono identiche a quelle del del stor progetto request possiamo anche utilizzare rditalietà semplicemente estende la stor progetto re" | `medium` | `pending` |
+| `00:25:00` | Chapter window 00:25:00-00:30:00, 10 timed segments (relations/enums/casting) | "programmatori eccetera eccetera e anche in questione di sottilizzo delle librerie che mi sono utili per la documentazione delle mie PI con queste swag" | `medium` | `pending` |
+| `00:30:00` | Chapter window 00:30:00-00:35:00, 10 timed segments (relations/enums/casting) | "vediamo le join non stiamo parlando di eloquent stiamo parlando del query builder ok può essere utile in alcuni casi per soprattutto quest'anno i perf" | `medium` | `pending` |
+| `00:35:00` | Chapter window 00:35:00-00:40:00, 10 timed segments (relations/enums/casting) | "con i suoi dati aggiornati con la funzione refresh e poi dopo faccio la client in questo modo io qua sto caricando eventualmente se c'ho la funzione d" | `medium` | `pending` |
+| `00:40:00` | Chapter window 00:40:00-00:41:07, 3 timed segments (relations/enums/casting) | "bene ragazzoli una buona lezione di ripasso ogni tanto ci vuole per non andare a dimenticare tutti questi concetti che stiamo aprendendo molto velocem" | `medium` | `pending` |
 
 ## Open questions
 

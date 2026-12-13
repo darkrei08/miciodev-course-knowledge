@@ -4,15 +4,15 @@
 
 - Video ID: `eh7ud3lZekw`
 - Video URL: `https://www.youtube.com/watch?v=eh7ud3lZekw`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/eh7ud3lZekw.it.srt`, sha256 `eb14ea3f45ed7dbc1cfee1a58f72ee42fda0faf05b0d6bf489adc2159fe94295`
-- Tool/model: `micio-distill subtitles+timed`, 1032 timed records, transcript_timed_hash `28b57d91f2919f9d...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/eh7ud3lZekw.it.srt`, sha256 `ec7a99280d6031a08b4be8cd1a2bd795980e2f4a53b7fd215192e7c9ecd5a9d5`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 39 timed records, transcript_timed_hash `9aeecc08e3ab9183...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,10 +21,10 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:02, 262 timed segments (database/Eloquent) | "Molto molto bene, ragazzacci. Andiamo avanti con il nostro corso. Oggi faremo" | `medium` | `pending` |
-| `00:05:02` | Chapter window 00:05:02-00:10:03, 270 timed segments (database/Eloquent) | "importando il modello nuovo client, anche se ancora non ci abbiamo guardato" | `medium` | `pending` |
-| `00:10:03` | Chapter window 00:10:03-00:15:04, 282 timed segments (database/Eloquent) | "Quindi, 127.0.0.1, nel mio caso, che c'ho maledetto Docker che gira sul" | `medium` | `pending` |
-| `00:15:04` | Chapter window 00:15:04-00:19:10, 218 timed segments (database/Eloquent) | "a tutte le classi funzioni che magari utilizzeranno due classi su 50, ma anche" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (database/Eloquent) | "delle tabelle alla singola tabella della base ok quindi per la maggior parte delle tabelle da base avremo un modello poi ci sono casi particolari per " | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (database/Eloquent) | "sensibili quindi sinceramente non ce lo mettiamo a punto ok riproviamo con il nostro tinker ok perché non si aggiornate automaticamente il tinker quin" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:15:00, 10 timed segments (database/Eloquent) | "l'anderscore non il camel case non letter maiusco sui nomi dei tabelle ma neanche sui nomi dei campi usiamo si quelli sempre uno standard che è usare " | `medium` | `pending` |
+| `00:15:00` | Chapter window 00:15:00-00:19:10, 9 timed segments (database/Eloquent) | "a grandi linee se volete saperne di più della programmazione OOP non avete ancora le basi nelle live c'è ne una dove spiego tutti i concetti fondament" | `medium` | `pending` |
 
 ## Open questions
 

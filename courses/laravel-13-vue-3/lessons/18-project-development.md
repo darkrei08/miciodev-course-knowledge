@@ -4,15 +4,15 @@
 
 - Video ID: `JlT4_V6Me5o`
 - Video URL: `https://www.youtube.com/watch?v=JlT4_V6Me5o`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/JlT4_V6Me5o.it.srt`, sha256 `c527e98c513a4352d3fdb8f93c787775eefb9d4c96b833cbb7bddf33076faaaa`
-- Tool/model: `micio-distill subtitles+timed`, 788 timed records, transcript_timed_hash `5347e054060b769e...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/JlT4_V6Me5o.it.srt`, sha256 `421c0898e19644dff4f29b7313645c2290e4a2ffa3237119b537f23540560dee`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 32 timed records, transcript_timed_hash `01d04dec9f0592bc...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,10 +21,10 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:02, 258 timed segments (project development) | "lezione che toccheremo sia il back-end e sia il front-end, così vi iniziate ad" | `medium` | `pending` |
-| `00:05:02` | Chapter window 00:05:02-00:10:06, 240 timed segments (project development) | "meno, però è una collection in realtà, un oggetto particolare che mi ritorna" | `medium` | `pending` |
-| `00:10:06` | Chapter window 00:10:06-00:15:06, 244 timed segments (project development) | "alfabetico, se riesco, per tenerli belli ordinati e visibili." | `medium` | `pending` |
-| `00:15:06` | Chapter window 00:15:06-00:15:55, 46 timed segments (project development) | "settimana corrente, mese corrente, mese passato, l'anno corrente, avete libertà" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (project development) | "qui è un date dobbiamo fare to date string altrimenti se è un time stamp possiamo utilizzare questa sintasi qui esempici in realtà se penso che anche " | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (project development) | "diverso quindi qua c'abbiamo i dindini e qua invece abbiamo i dindini che sono già precalcolati dalle spese questo più semplice sono spese direttament" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:15:00, 10 timed segments (project development) | "allora mi mostri tutto questo qua dentro come sempre altrimenti non farà neanche il controllo di quello che c'è dentro altrimenti esplode se non facci" | `medium` | `pending` |
+| `00:15:00` | Chapter window 00:15:00-00:15:55, 2 timed segments (project development) | "finis solitamente se è apposto perché potete fare qualsiasi combinazione cioè oggi ieri la settimana scorsa settimana corrente mese corrente mese pass" | `medium` | `pending` |
 
 ## Open questions
 

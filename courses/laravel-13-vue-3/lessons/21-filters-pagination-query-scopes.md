@@ -4,15 +4,15 @@
 
 - Video ID: `KefMiEEONiA`
 - Video URL: `https://www.youtube.com/watch?v=KefMiEEONiA`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/KefMiEEONiA.it.srt`, sha256 `58ff9a06fb8081c183b8b7a83919e0526f3c7b273c523f430c6af812a8db13e5`
-- Tool/model: `micio-distill subtitles+timed`, 504 timed records, transcript_timed_hash `b47c98abcc9ea90b...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/KefMiEEONiA.it.srt`, sha256 `9534e3b285fa3e2644d99c9e8f33bd0420ea02a37a43f7434373ae85b8e796ca`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 19 timed records, transcript_timed_hash `54dd12e3b28bde2c...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,8 +21,8 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:03, 258 timed segments (filters/pagination/query scopes) | "soprattutto per i filtri di ricerca. Così non ci dimentichiamo neanche di" | `medium` | `pending` |
-| `00:05:03` | Chapter window 00:05:03-00:09:25, 246 timed segments (filters/pagination/query scopes) | "qui ho sparato la funzione di Eloquent per fare il when, ok? Il when, il where," | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (filters/pagination/query scopes) | "molto molto bene ragazzacci oggi una lezione è velocissima per ripassare le funzioni scoped utilizzate soprattutto per i filtri di ricerca così non ci" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:09:24, 9 timed segments (filters/pagination/query scopes) | "soli tutto qua oggi lezione corta per ripassare le funzioni scopte capire la questione del when come funzione qual è la logica e ricercare di non farl" | `medium` | `pending` |
 
 ## Open questions
 

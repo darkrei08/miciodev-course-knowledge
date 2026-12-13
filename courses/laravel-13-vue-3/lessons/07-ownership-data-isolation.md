@@ -4,15 +4,15 @@
 
 - Video ID: `3Dpim5Vk9sY`
 - Video URL: `https://www.youtube.com/watch?v=3Dpim5Vk9sY`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/3Dpim5Vk9sY.it.srt`, sha256 `6c66aaff3591d87a1a1abdb0f37fd8d2e9fad6c9c41b410651a845f42f54aa2d`
-- Tool/model: `micio-distill subtitles+timed`, 956 timed records, transcript_timed_hash `8cffed1e6ac0f565...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/3Dpim5Vk9sY.it.srt`, sha256 `c800a739b298eb4d275b19e211dea5778015db4e8e65717d114a121be0b4c439`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 38 timed records, transcript_timed_hash `2240fe7051d5f424...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,10 +21,10 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:02, 237 timed segments (ownership/data isolation) | "propri progetti, eccetera, eccetera. Quindi partiamo a lavorare dal backend" | `medium` | `pending` |
-| `00:05:02` | Chapter window 00:05:02-00:10:04, 265 timed segments (ownership/data isolation) | "consiglio di fare di usare sempre questo standard, quindi se è disponibile, fin" | `medium` | `pending` |
-| `00:10:04` | Chapter window 00:10:04-00:15:05, 276 timed segments (ownership/data isolation) | "Query è il nostro parametro d'appoggio per andare a modificare con Eloquent la" | `medium` | `pending` |
-| `00:15:05` | Chapter window 00:15:05-00:18:36, 178 timed segments (ownership/data isolation) | "droppare tutto il database perdendosi ovviamente anche le tabelle migrazioni e" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (ownership/data isolation) | "però invece adesso hanno spostato in una funzione protected ma penso che sia retro compatibile anche la vecchia versione dove ritorno semplicemente un" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (ownership/data isolation) | "singolo, così ci fa anche, no, avvicinare al nome del modello. Quindi avvicinare al nome del modello. Quindi avvicinare al nome del modello. Quindi se" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:15:00, 10 timed segments (ownership/data isolation) | "si è appost che put che get eccetera quelli più famosi sono per esempio alt recina alt che quello da evitare come una morte che non accetta solitament" | `medium` | `pending` |
+| `00:15:00` | Chapter window 00:15:00-00:18:36, 8 timed segments (ownership/data isolation) | "ovviamente lui non ce l'ha in database registrato e lo aggiungerà alla migrazione solo di quel nuovo file se invece lo forso in questo modo con due pu" | `medium` | `pending` |
 
 ## Open questions
 

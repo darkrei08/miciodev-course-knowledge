@@ -4,15 +4,15 @@
 
 - Video ID: `Ms1jNmZYngQ`
 - Video URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/Ms1jNmZYngQ.it.srt`, sha256 `1c87e41fdc7c1bf12f9ebfb87f64ca4591d2e839a3c703bebd11f2f2942d8002`
-- Tool/model: `micio-distill subtitles+timed`, 2722 timed records, transcript_timed_hash `de6101a68f24798e...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/Ms1jNmZYngQ.it.srt`, sha256 `a0a154af0da57f97d58f2a6d1f0e1754b07d2e32a2c485f2eca844effbd76145`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 97 timed records, transcript_timed_hash `510ae52b065c7d2f...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,16 +21,16 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:03` | Chapter window 00:00:03-00:05:04, 276 timed segments (foundations/architecture) | "Molto molto bene, ragazzacci. Avete votato al sondaggio e sono rimasti in" | `medium` | `pending` |
-| `00:05:04` | Chapter window 00:05:04-00:10:05, 296 timed segments (foundations/architecture) | ">> Soprattutto lavorando anche sulla parte di performance. Laravel" | `medium` | `pending` |
-| `00:10:05` | Chapter window 00:10:05-00:15:09, 296 timed segments (foundations/architecture) | "sconsiglio di usare durante il corso, se no altrimenti non apprendete niente. Poi" | `medium` | `pending` |
-| `00:15:09` | Chapter window 00:15:09-00:20:10, 266 timed segments (foundations/architecture) | "funzionalità, eccetera e modificarlo e quant'altro, abbiamo il nostro workspace" | `medium` | `pending` |
-| `00:20:10` | Chapter window 00:20:10-00:25:11, 280 timed segments (foundations/architecture) | "Usiamo VS Code, classico VS Code che va bene per tutti, bene o male lo sanno" | `medium` | `pending` |
-| `00:25:11` | Chapter window 00:25:11-00:30:13, 298 timed segments (foundations/architecture) | "l'API key privata, ogni cliente c'ha la gente si può generare le sue API key," | `medium` | `pending` |
-| `00:30:13` | Chapter window 00:30:13-00:35:13, 274 timed segments (foundations/architecture) | "Ok? Qui vedete le varie opzioni, c'è per esempio default che è SQLite." | `medium` | `pending` |
-| `00:35:13` | Chapter window 00:35:13-00:40:15, 270 timed segments (foundations/architecture) | "funzione arrow function di JavaScript, con un parametro di tipo blueprint, ok?" | `medium` | `pending` |
-| `00:40:15` | Chapter window 00:40:15-00:45:15, 306 timed segments (foundations/architecture) | "plurale, quindi automaticamente non devo per forza specificare che la tabella si" | `medium` | `pending` |
-| `00:45:15` | Chapter window 00:45:15-00:48:08, 160 timed segments (foundations/architecture) | "Quindi questo è come prima cosa, andiamo a installare anche NPM giusto per avere" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (foundations/architecture) | "il corso di Python base e il corso di Laravel base. Laravel base. Laravel base. >> [sbuffare] >> Visto che, come sapete, io sono un esperto di Laravel" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (foundations/architecture) | "vediamo un po' di velocità di esecuzione delle query questo lo stanno sempre migliorando pian piano si è raggiunto comunque un punto ottimo al momento" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:15:00, 10 timed segments (foundations/architecture) | "alcune funzionalità. Solitamente lo fanno installare perché Laravel, essendo fanno installare perché Laravel, essendo fanno installare perché Laravel," | `medium` | `pending` |
+| `00:15:00` | Chapter window 00:15:00-00:20:00, 10 timed segments (foundations/architecture) | "installa già di base non è piccolo l'aravell,un bel mattone come premo che ragazzi quindi tenetene conto ok tra le varie cose queste sono le installaz" | `medium` | `pending` |
+| `00:20:00` | Chapter window 00:20:00-00:25:00, 10 timed segments (foundations/architecture) | "Quindi vediamo che eh, qui dice che PHP deve essere almeno eh, qui dice che PHP deve essere almeno eh, qui dice che PHP deve essere almeno alla 8.3, a" | `medium` | `pending` |
+| `00:25:00` | Chapter window 00:25:00-00:30:00, 10 timed segments (foundations/architecture) | "più la parte di cripting se vi interessa penso che sia la persona giusta per cui prendere queste informazioni qui la diciamo questo numero più è grand" | `medium` | `pending` |
+| `00:30:00` | Chapter window 00:30:00-00:35:00, 10 timed segments (foundations/architecture) | "la classe come vedete posso anche non nominarla quindi con retorno a new class posso andare a creare una classe che non ha nome effettivamente ed è ut" | `medium` | `pending` |
+| `00:35:00` | Chapter window 00:35:00-00:40:00, 10 timed segments (foundations/architecture) | "per quello mi sono importato anche schema blueprint come libreria table ok questa table adesso mi date le funzioni per dirgli tutti i campi le tipolog" | `medium` | `pending` |
+| `00:40:00` | Chapter window 00:40:00-00:45:00, 10 timed segments (foundations/architecture) | "ogni volta abbiamo fare questa cosa perché migrazioni dovevo poter gestire come se fosse degli step di migrazioni quindi posso andare avanti posso and" | `medium` | `pending` |
+| `00:45:00` | Chapter window 00:45:00-00:48:09, 7 timed segments (foundations/architecture) | "si chiama querey option delete però vedremo pian piano se avete già una base il resto API vi mangnate anche questa quindi vi spiegherò più in piano an" | `medium` | `pending` |
 
 ## Open questions
 

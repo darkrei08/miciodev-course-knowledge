@@ -4,15 +4,15 @@
 
 - Video ID: `UVdI2hTRPw8`
 - Video URL: `https://www.youtube.com/watch?v=UVdI2hTRPw8`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/UVdI2hTRPw8.it.srt`, sha256 `8ad0bd5e5f225a6a5b8fcb3d5bc55812de9728edee652f5bf492bef0b9366498`
-- Tool/model: `micio-distill subtitles+timed`, 670 timed records, transcript_timed_hash `3cba14b18c4f9584...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/UVdI2hTRPw8.it.srt`, sha256 `f652cc1db0da4fe008bb60cd3dfd6e6a7df081dae2fa48f6fb3fabf1540752af`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 27 timed records, transcript_timed_hash `db90dbdf86d5bd4f...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,9 +21,9 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:03, 258 timed segments (auth flow) | "Molto molto bene, signori. Oggi vedremo un pochino la fase di registrazione e" | `medium` | `pending` |
-| `00:05:03` | Chapter window 00:05:03-00:10:05, 260 timed segments (auth flow) | "e ci andiamo a mettere i campi che ci servono di ritorno da parte del server." | `medium` | `pending` |
-| `00:10:05` | Chapter window 00:10:05-00:13:10, 152 timed segments (auth flow) | "funzione qui, per esempio, quando vado nella pagina profilo per auto compilarmi" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (auth flow) | "Come vedete all'interno di Autorize, qui stiamo mettendo "return through" in questo caso, che vuol dire va bene per tutti, utenti non logati, utenti l" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (auth flow) | "va qui dentro va avanti non esce dalla funzione la quest session regenerate fa lo stesso giochino sopra quindi mi rigenerà la sessione con i dati uten" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:13:10, 7 timed segments (auth flow) | "quindi il request come vedete qui no request resource quindi qui la generata la sessione e mi ha ritornato i dati di user tramite questa funzione qui " | `medium` | `pending` |
 
 ## Open questions
 

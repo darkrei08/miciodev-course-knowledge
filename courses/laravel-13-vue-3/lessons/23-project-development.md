@@ -4,15 +4,15 @@
 
 - Video ID: `51Nr9YOAXdg`
 - Video URL: `https://www.youtube.com/watch?v=51Nr9YOAXdg`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/51Nr9YOAXdg.it.srt`, sha256 `d2a47a5b6a07876496c757aa1aca1b83ba5c691fef7f7db4bb578ec212365984`
-- Tool/model: `micio-distill subtitles+timed`, 1912 timed records, transcript_timed_hash `16b4fe5ff767a86e...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/51Nr9YOAXdg.it.srt`, sha256 `3827c6b5116aa5bbde20c5daf4ed5d1f07016e1f2446679916b1809ded752497`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 71 timed records, transcript_timed_hash `78b49829ce392bbb...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,13 +21,14 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:03, 286 timed segments (project development) | "loro. Distinguiamo i due. Allora, gli unit test sono quelli che agiscono sulla" | `medium` | `pending` |
-| `00:05:03` | Chapter window 00:05:03-00:10:03, 280 timed segments (project development) | "sceglierà il database che avete deciso qui per la connessione con questo user e" | `medium` | `pending` |
-| `00:10:03` | Chapter window 00:10:03-00:15:08, 278 timed segments (project development) | "una factory in modo da utilizzarla, adesso vedremo, molto più facilmente" | `medium` | `pending` |
-| `00:15:10` | Chapter window 00:15:10-00:20:11, 270 timed segments (project development) | "Questa volta testiamo sempre la stessa cosa, però testiamo la validazione degli" | `medium` | `pending` |
-| `00:20:11` | Chapter window 00:20:11-00:25:11, 266 timed segments (project development) | "progetto chiamato test project in status project status active. Vi Vi gli enum?" | `medium` | `pending` |
-| `00:25:11` | Chapter window 00:25:11-00:30:12, 258 timed segments (project development) | "Adesso facciamo la verifica dello stop. Creiamo il progetto, facciamo il nostro" | `medium` | `pending` |
-| `00:30:12` | Chapter window 00:30:12-00:35:03, 274 timed segments (project development) | "Quindi lui li rilancia di nuovo i test, però poi calcola per ogni funzionalità," | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (project development) | "automaticato quando si lancia il primo test che mi faccia tutta la migrazione di tutto il database con tutti i dati che mi servono per fare qualsiasi " | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (project development) | "altrimenti fai un nashmake della stringa statica password ok quindi se non mettono una password la password che sto inserendo per questo tente in real" | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:15:00, 10 timed segments (project development) | "appena è inserito il record di ritorno mi deve tornare una struttura fatta in questo modo con anche la chiave data punto name con l'interno quello che" | `medium` | `pending` |
+| `00:15:00` | Chapter window 00:15:00-00:20:00, 10 timed segments (project development) | "controllo anche che nella tabella client non ci sia un record il numero di record interno della tabella client è 0 avete visto che qui sta dicendo 0 n" | `medium` | `pending` |
+| `00:20:00` | Chapter window 00:20:00-00:25:00, 10 timed segments (project development) | "il progetto è specifico task di in questo caso stiamo creando solo sul progetto eventuale descrizione cosa va qua fa un controllo che non ci sia già u" | `medium` | `pending` |
+| `00:25:00` | Chapter window 00:25:00-00:30:00, 10 timed segments (project development) | "quando poi lavoreremo con gli agenti e quello che sia si sviluppano solitamente per a fare un lavoro in peccabbia e prenda subito prima i test unit fe" | `medium` | `pending` |
+| `00:30:00` | Chapter window 00:30:00-00:35:00, 10 timed segments (project development) | "sono più di alto sulle parti funzionali quindi sui controller, sui modelli, sui services li servono effettivamente test però li facciamo sulle endpoin" | `medium` | `pending` |
+| `00:35:00` | Chapter window 00:35:00-00:35:04, 1 timed segments (project development) | "prossima lezione. Ciao belli!" | `medium` | `pending` |
 
 ## Open questions
 

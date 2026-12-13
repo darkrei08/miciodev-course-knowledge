@@ -1,12 +1,5 @@
 [
   {
-    "attribution": "creator",
-    "evidence_ids": [
-      "4296298cce5a1ac60c436699c64e315c935f09298c142ddcb3a6f7d2ef5bcee1"
-    ],
-    "text": "Lesson 01 (foundations/architecture) opens with the chapter window 00:00:03-00:05:04 of the creator's captions."
-  },
-  {
     "attribution": "inference",
     "evidence_ids": [
       "447052db6527e99a2fe34a91a5990a693a66231e1650e5b439cd0df8233965f3"
@@ -21,5 +14,12 @@
     ],
     "inference": true,
     "text": "Keep reusable business logic in a service layer instead of controllers (repository convention synthesized from course practices, not a creator transcript claim)."
+  },
+  {
+    "attribution": "creator",
+    "evidence_ids": [
+      "910b5cb25246ff8db30956d2f1d461bbe449bf69c96287ba01cac29eec9d1bad"
+    ],
+    "text": "Lesson 01 (foundations/architecture) opens with the chapter window 00:00:03-00:05:04 of the creator's captions."
   }
 ]

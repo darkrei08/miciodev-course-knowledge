@@ -1,9 +1,14 @@
 {
   "by_state": {
-    "discovered": 24
+    "distilled": 24
   },
   "course_id": "laravel-13-vue-3",
+  "entries": 24,
+  "notes_preserved_human": 0,
+  "notes_skipped": 0,
+  "notes_written": 24,
   "pending_transcription": 0,
+  "retrieval_date": "2026-12-14",
   "schema_version": 1,
   "total": 24
 }

@@ -4,15 +4,15 @@
 
 - Video ID: `ciMmwi4gnnc`
 - Video URL: `https://www.youtube.com/watch?v=ciMmwi4gnnc`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/ciMmwi4gnnc.it.srt`, sha256 `a128dcd7fdb103f8515eb5d3cec938dc5b03810ae5977ad4c0915a97c6bcde8c`
-- Tool/model: `micio-distill subtitles+timed`, 238 timed records, transcript_timed_hash `057dd092a8181b37...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/ciMmwi4gnnc.it.srt`, sha256 `60d89e6bd2ca410ee51270f176a53d1e10127720e8f8e6172c8760035a28276b`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 10 timed records, transcript_timed_hash `f4edaf841c4f0148...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,7 +21,7 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:04:35, 238 timed segments (authorization) | "Molto bene, signori, oggi mini lezione sulle policies. Vediamo un pochino come" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:04:35, 10 timed segments (authorization) | "in questo punto singolarmente per cambiare eventuali logiche abbiamo automaticamente tutta la parte di client controller già predisposta non dobbiamo " | `medium` | `pending` |
 
 ## Open questions
 

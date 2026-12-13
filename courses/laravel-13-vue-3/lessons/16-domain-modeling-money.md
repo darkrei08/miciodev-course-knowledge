@@ -4,15 +4,15 @@
 
 - Video ID: `sYqrhv2SNo0`
 - Video URL: `https://www.youtube.com/watch?v=sYqrhv2SNo0`
-- Playlist/source URL: `https://www.youtube.com/playlist?list=PLHG2hvLRbYZI`
-- Retrieval date: `2026-12-13`
-- Input type: `captions` (local Italian subtitles downloaded by Pinchflat, distilled locally; not redistributed)
-- Input location or content hash: `local-only projects/corso-laravel-13-vue-3/input/sYqrhv2SNo0.it.srt`, sha256 `5218f05848793ccfd6c3c8fffa07605f52333f136b7b9539257387b680614e48`
-- Tool/model: `micio-distill subtitles+timed`, 482 timed records, transcript_timed_hash `a30e68b0d7dc1aac...`
+- Playlist/source URL: `https://www.youtube.com/watch?v=Ms1jNmZYngQ`
+- Retrieval date: `2026-12-14`
+- Input type: `asr` (local ASR transcript generated with the faster-whisper adapter in CI; NOT creator captions; distilled locally in the runner; not redistributed)
+- Input location or content hash: `local-only input/sYqrhv2SNo0.it.srt`, sha256 `3f04cf8fb512fb5063d70eeb2df03a6f96eb3c0237bcafea68ab0fe82884c6b8`
+- Tool/model: `media-distill subtitles+timed` + faster-whisper adapter (ASR fallback), 22 timed records, transcript_timed_hash `22b4ad14e2e3124f...`
 
 ## Evidence status
 
-- Confidence: `medium` (automatic captions; terminology not yet human-reviewed)
+- Confidence: `medium` (local ASR transcript; terminology not yet human-reviewed)
 - Verification status: `pending`
 - Reviewer: `automated distillation, pending human review`
 - Verification date: `pending`
@@ -21,9 +21,9 @@
 
 | Timestamp | Note or claim | Evidence excerpt/reference | Confidence | Verification status |
 | --- | --- | --- | --- | --- |
-| `00:00:02` | Chapter window 00:00:02-00:05:03, 224 timed segments (domain modeling/money) | "Molto molto bene, ragazzacci. Oggi una lezioncina così leggerina, perché sennò" | `medium` | `pending` |
-| `00:05:03` | Chapter window 00:05:03-00:08:53, 162 timed segments (domain modeling/money) | "Category stessa cosa, però lo facciamo massimo 100, perché bastano e avanzano" | `medium` | `pending` |
-| `00:09:09` | Chapter window 00:09:09-00:10:50, 96 timed segments (domain modeling/money) | "Abbiamo aggiunto la get che dipende dal singolo progetto, quindi non mi faccio" | `medium` | `pending` |
+| `00:00:00` | Chapter window 00:00:00-00:05:00, 10 timed segments (domain modeling/money) | "che ritorna sempre true e nostre regole descrizione obbligatorio stringa massima 255 caratteri perché nella migration e descrizione è una stringa quin" | `medium` | `pending` |
+| `00:05:00` | Chapter window 00:05:00-00:10:00, 10 timed segments (domain modeling/money) | "il singolo progetto sempre comunque quindi sto legando strettamente in questo caso le spese a un progetto non è una best practice come logica diciamo " | `medium` | `pending` |
+| `00:10:00` | Chapter window 00:10:00-00:10:49, 2 timed segments (domain modeling/money) | "stessa cosa per delete ok questo ragionamento degli altri che avevamo molto simili se vedo che non mi conviene sintatticamente usare piresource perché" | `medium` | `pending` |
 
 ## Open questions
 
