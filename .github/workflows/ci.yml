@@ -48,5 +48,7 @@ jobs:
       - name: Run toolkit test suite against pinned revision
         working-directory: toolkit
         run: python3 -m unittest discover tests
-      - name: Doctor smoke test
-        run: media-distill doctor
+      - name: Doctor smoke test (JSON report; host tools optional on runners)
+        run: |
+          media-distill doctor > doctor.json || true
+          python3 -c "import json; d=json.load(open('doctor.json')); assert 'ffmpeg' in d and 'ffprobe' in d, d"

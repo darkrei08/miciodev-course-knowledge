@@ -25,6 +25,12 @@ def main(argv: list[str] | None = None) -> int:
     catalog = json.loads((root / "catalog" / "sources.json").read_text(encoding="utf-8"))
     sources = {s["id"]: s for s in catalog.get("sources", [])}
     memberships = catalog.get("memberships", [])
+    catalog_keys = {f"{s.get('platform', 'youtube')}:{s['id']}" for s in catalog.get("sources", [])}
+    membership_keys = {m.get("source_key") for m in memberships if isinstance(m, dict)}
+    if not membership_keys <= catalog_keys:
+        errors.append(f"memberships reference missing catalog sources: {sorted(membership_keys - catalog_keys)}")
+    if not catalog_keys <= membership_keys:
+        errors.append(f"catalog sources without any membership: {sorted(catalog_keys - membership_keys)}")
     courses = json.loads((root / "catalog" / "courses.json").read_text(encoding="utf-8"))["courses"]
 
     report_courses = []
@@ -43,6 +49,9 @@ def main(argv: list[str] | None = None) -> int:
         ]
         if set(pl_ids) != set(member_ids):
             errors.append(f"course {cid}: playlist/membership mismatch")
+        unknown = [i for i in pl_ids if i not in sources]
+        if unknown:
+            errors.append(f"course {cid}: playlist ids missing from catalog: {unknown}")
         if len(pl_ids) != len(set(pl_ids)):
             errors.append(f"course {cid}: duplicate playlist ids")
         lessons = sorted((root / "courses" / cid / "lessons").glob("*.md"))
