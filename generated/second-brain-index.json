@@ -1,0 +1,39 @@
+{
+  "catalog_sources": 24,
+  "claims": 3,
+  "courses": [
+    {
+      "course_id": "laravel-13-vue-3",
+      "lessons": [
+        "01-foundations-architecture.md",
+        "02-http-api-flow.md",
+        "03-database-eloquent.md",
+        "04-validation-api-resources.md",
+        "05-spa-auth.md",
+        "06-auth-flow.md",
+        "07-ownership-data-isolation.md",
+        "08-authorization.md",
+        "09-relations-enums-casting.md",
+        "10-frontend-backend-integration.md",
+        "11-frontend-auth-route-guards.md",
+        "12-full-stack-crud.md",
+        "13-project-listing-api-contract.md",
+        "14-nested-resources.md",
+        "15-service-layer.md",
+        "16-domain-modeling-money.md",
+        "17-project-page-frontend.md",
+        "18-project-development.md",
+        "19-project-development.md",
+        "20-project-development.md",
+        "21-filters-pagination-query-scopes.md",
+        "22-http-api-flow.md",
+        "23-project-development.md",
+        "24-quality-gate.md"
+      ],
+      "title": "Laravel 13 + Vue 3 da ZERO"
+    }
+  ],
+  "evidence_entries": 108,
+  "memberships": 24,
+  "schema_version": 1
+}

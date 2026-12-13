@@ -19,3 +19,4 @@ to lesson evidence.
 - Pilot claims: [`claims.json`](claims.json) — validated in CI via
   `media_distill.contracts.validate_claim`; creator attribution only with a
   cited creator-source kind, practices rows stay `inference`.
+- Generated second-brain index: [`../generated/second-brain-index.md`](../generated/second-brain-index.md) (regenerate with `media-distill index <repo>`)
