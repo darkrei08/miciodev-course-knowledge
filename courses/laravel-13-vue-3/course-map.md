@@ -35,4 +35,4 @@ The linked FreelanceDesk repositories provide public code-oriented evidence for 
 
 ## Not yet supported
 
-Human-verified transcript claims. Per-video notes in `distillations/videos/` are automated first-pass distillations: timestamps and excerpts come from local captions, confidence is medium, and verification is pending a human reviewer.
+Human-verified transcript claims. Per-video notes in `lessons/` are automated first-pass distillations: timestamps and excerpts come from local captions, confidence is medium, and verification is pending a human reviewer.
