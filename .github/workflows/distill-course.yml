@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install yt-dlp
-        run: python3 -m pip install --disable-pip-version-check yt-dlp faster-whisper
+        run: python3 -m pip install --disable-pip-version-check yt-dlp openai-whisper
       - name: Write rights gate record from secret
         env:
           COURSE_GATE_JSON: ${{ secrets.COURSE_GATE_JSON }}
