@@ -1,0 +1,26 @@
+{
+  "creators": [
+    {
+      "id": "miciodev",
+      "name": "MicioDev",
+      "platform_accounts": [
+        {
+          "platform": "youtube",
+          "playlist_url": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI"
+        }
+      ]
+    },
+    {
+      "id": "fiscosemplice",
+      "name": "Fisco Semplice",
+      "platform_accounts": [
+        {
+          "channel_id": "UCP0WErg2LNL1K_S9eI9QoQA",
+          "platform": "youtube",
+          "streams_url": "https://www.youtube.com/@fiscosemplice/streams"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

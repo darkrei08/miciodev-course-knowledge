@@ -1,5 +1,5 @@
 {
-  "catalog_sources": 24,
+  "catalog_sources": 123,
   "claims": 3,
   "courses": [
     {
@@ -31,9 +31,14 @@
         "24-quality-gate.md"
       ],
       "title": "Laravel 13 + Vue 3 da ZERO"
+    },
+    {
+      "course_id": "affitti-brevi-fisco",
+      "lessons": [],
+      "title": "Affitti Brevi, Fisco e Strutture Ricettive (live)"
     }
   ],
   "evidence_entries": 108,
-  "memberships": 24,
+  "memberships": 123,
   "schema_version": 1
 }
