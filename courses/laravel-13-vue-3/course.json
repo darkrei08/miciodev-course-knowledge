@@ -1,0 +1,281 @@
+{
+  "asr_language": "it",
+  "code_observations_md": "The linked FreelanceDesk repositories provide public code-oriented evidence for a separated Laravel API and Vue frontend, request validation and API resources, policy-based authorization, Sanctum SPA authentication, and Vue Axios/Pinia/Router integration. These observations should not be rewritten as claims about what a video says until a timestamped per-video note supports them.",
+  "course_id": "laravel-13-vue-3",
+  "course_map_intro": "Playlist metadata is verified for all {count} entries. Subtitles were fetched and distilled in CI; per-video notes are transcript-derived but pending human verification. Full transcripts are never redistributed (see `NOTICE.md`).",
+  "creator_id": "miciodev",
+  "default_docs": [
+    "https://laravel.com/docs/13.x/",
+    "https://vuejs.org/guide/introduction.html"
+  ],
+  "default_topic": "project development",
+  "extra_practices": [
+    {
+      "evidence": "Playlist title metadata plus locally distilled captions; per-video note pending human verification.",
+      "practice": "Model nested resources explicitly instead of flattening parent-child endpoints.",
+      "source": "Task/Nested Resources video (see course map sequence 14)"
+    },
+    {
+      "evidence": "Playlist title metadata plus locally distilled captions; per-video note pending human verification.",
+      "practice": "Keep reusable business logic in a service layer instead of controllers.",
+      "source": "Time Tracker/Service Layer video (see course map sequence 15)"
+    },
+    {
+      "evidence": "Playlist title metadata plus locally distilled captions; per-video note pending human verification.",
+      "practice": "Implement filtering, search, pagination, and query scopes as reusable query building blocks.",
+      "source": "Filters/search/pagination/query scopes video (see course map sequence 20)"
+    },
+    {
+      "evidence": "Playlist title metadata plus locally distilled captions; per-video note pending human verification.",
+      "practice": "Run an explicit quality gate on frontend and backend before calling a lesson done.",
+      "source": "Quality gate video (see course map sequence 23)"
+    }
+  ],
+  "glossary_md": "# Glossary\n\nTerms as used in the course, verified against official documentation. English\nAPI and class names stay unchanged; explanations are in Italian.\n\n| Term | Meaning | Official docs |\n| --- | --- | --- |\n| Laravel | Framework PHP full-stack per API e applicazioni web | https://laravel.com/docs/13.x |\n| Route / Controller | URL verso azione HTTP; logica nella action del controller | https://laravel.com/docs/13.x/routing |\n| Migration | Versionamento dello schema del database | https://laravel.com/docs/13.x/migrations |\n| Eloquent Model | ORM: tabelle come classi PHP | https://laravel.com/docs/13.x/eloquent |\n| Relationship | Collegamenti tra modelli (hasMany, belongsTo, ...) | https://laravel.com/docs/13.x/eloquent-relationships |\n| FormRequest | Validazione dedicata per-request, regole in un posto solo | https://laravel.com/docs/13.x/validation |\n| API Resource | Forma JSON delle risposte, distinta dai modelli | https://laravel.com/docs/13.x/eloquent-resources |\n| Sanctum | Autenticazione SPA con cookie e CSRF | https://laravel.com/docs/13.x/sanctum |\n| Policy | Autorizzazione per-risorsa, separata dall'autenticazione | https://laravel.com/docs/13.x/authorization |\n| Ownership | Isolamento dati per utente proprietario | https://laravel.com/docs/13.x/authorization |\n| Casting / Enum | Conversioni di attributo e tipi enumerati tipizzati | https://laravel.com/docs/13.x/casting |\n| Query Scope | Filtri query riutilizzabili e componibili | https://laravel.com/docs/13.x/eloquent |\n| Pagination | Risposte a pagine con metadati | https://laravel.com/docs/13.x/pagination |\n| Service Layer | Logica applicativa riusabile fuori dai controller | https://laravel.com/docs/13.x/container |\n| Vue 3 | Framework frontend reattivo a componenti | https://vuejs.org/guide/introduction.html |\n| Composition API | API di composizione della logica reattiva in Vue | https://vuejs.org/guide/extras/composition-api-faq.html |\n| Pinia | Store di stato per Vue | https://pinia.vuejs.org/ |\n| Vue Router | Routing SPA e route guard | https://router.vuejs.org/ |\n| Axios | Client HTTP usato dal frontend verso le API | https://axios-http.com/ |\n",
+  "languages": [
+    "it",
+    "en"
+  ],
+  "observations_by_video": {
+    "-JDAc6m4IQI": "Introduces Sanctum SPA authentication concepts.",
+    "3Dpim5Vk9sY": "Isolates owned records so users cannot read each other's data.",
+    "Ms1jNmZYngQ": "Establishes the Laravel API + Vue 3 application context.",
+    "QYGMMaBhA3M": "Covers REST CRUD structure with FormRequest and API Resource.",
+    "RM02ecHr-K8": "Follows the route to controller to JSON request path.",
+    "StJRKILhPIE": "Builds Vue login/registration with route guards.",
+    "UVdI2hTRPw8": "Covers login, registration, and logout requests with FormRequest.",
+    "ciMmwi4gnnc": "Separates authentication from policy-based authorization.",
+    "eh7ud3lZekw": "Introduces migrations, models, and Eloquent.",
+    "fxhOFTLCWCg": "Connects Eloquent relationships, PHP enums, and casting.",
+    "sARWP3eIlgA": "Connects Vue through Axios, Pinia, and Sanctum."
+  },
+  "playlist_url": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+  "schema_version": 1,
+  "topics": [
+    {
+      "any_of": [
+        "route guard"
+      ],
+      "docs": [
+        "https://router.vuejs.org/",
+        "https://laravel.com/docs/13.x/sanctum"
+      ],
+      "topic": "frontend auth/route guards"
+    },
+    {
+      "all_of": [
+        "vue 3",
+        "login"
+      ],
+      "docs": [
+        "https://router.vuejs.org/",
+        "https://laravel.com/docs/13.x/sanctum"
+      ],
+      "topic": "frontend auth/route guards"
+    },
+    {
+      "any_of": [
+        "nested"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/eloquent-relationships",
+        "https://laravel.com/docs/13.x/routing"
+      ],
+      "topic": "nested resources"
+    },
+    {
+      "any_of": [
+        "spese",
+        "money"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/eloquent",
+        "https://laravel.com/docs/13.x/casting"
+      ],
+      "topic": "domain modeling/money"
+    },
+    {
+      "any_of": [
+        "sanctum"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/sanctum"
+      ],
+      "topic": "SPA auth"
+    },
+    {
+      "any_of": [
+        "policies",
+        "authorization"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/authorization"
+      ],
+      "topic": "authorization"
+    },
+    {
+      "any_of": [
+        "ownership",
+        "bug:"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/authorization"
+      ],
+      "topic": "ownership/data isolation"
+    },
+    {
+      "any_of": [
+        "formrequest"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/validation",
+        "https://laravel.com/docs/13.x/eloquent-resources"
+      ],
+      "topic": "validation/API resources"
+    },
+    {
+      "any_of": [
+        "route",
+        "controller",
+        "json"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/routing",
+        "https://laravel.com/docs/13.x/controllers"
+      ],
+      "topic": "HTTP/API flow"
+    },
+    {
+      "any_of": [
+        "migration",
+        "eloquent",
+        "database"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/migrations",
+        "https://laravel.com/docs/13.x/eloquent"
+      ],
+      "topic": "database/Eloquent"
+    },
+    {
+      "any_of": [
+        "relazioni",
+        "enum",
+        "casting"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/eloquent-relationships",
+        "https://laravel.com/docs/13.x/casting"
+      ],
+      "topic": "relations/enums/casting"
+    },
+    {
+      "any_of": [
+        "axios",
+        "pinia"
+      ],
+      "docs": [
+        "https://vuejs.org/guide/introduction.html",
+        "https://pinia.vuejs.org/"
+      ],
+      "topic": "frontend/backend integration"
+    },
+    {
+      "any_of": [
+        "guard",
+        "login",
+        "registrazione"
+      ],
+      "docs": [
+        "https://router.vuejs.org/",
+        "https://laravel.com/docs/13.x/sanctum"
+      ],
+      "topic": "frontend auth/route guards"
+    },
+    {
+      "any_of": [
+        "nested",
+        "task"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/eloquent-relationships",
+        "https://laravel.com/docs/13.x/routing"
+      ],
+      "topic": "nested resources"
+    },
+    {
+      "any_of": [
+        "time tracker",
+        "service layer"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/container"
+      ],
+      "topic": "service layer"
+    },
+    {
+      "any_of": [
+        "spese",
+        "money"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/eloquent",
+        "https://laravel.com/docs/13.x/casting"
+      ],
+      "topic": "domain modeling/money"
+    },
+    {
+      "any_of": [
+        "filtri",
+        "search",
+        "pagination",
+        "scopes"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/pagination",
+        "https://laravel.com/docs/13.x/eloquent"
+      ],
+      "topic": "filters/pagination/query scopes"
+    },
+    {
+      "any_of": [
+        "quality gate"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/testing"
+      ],
+      "topic": "quality gate"
+    },
+    {
+      "any_of": [
+        "lista progetti",
+        "contract"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/eloquent-resources",
+        "https://vuejs.org/guide/essentials/reactivity-fundamentals.html"
+      ],
+      "topic": "project listing/API contract"
+    },
+    {
+      "any_of": [
+        "pagina progetto"
+      ],
+      "docs": [
+        "https://vuejs.org/guide/introduction.html"
+      ],
+      "topic": "project page frontend"
+    },
+    {
+      "any_of": [
+        "crud",
+        "full stack"
+      ],
+      "docs": [
+        "https://laravel.com/docs/13.x/controllers",
+        "https://vuejs.org/guide/introduction.html"
+      ],
+      "topic": "full-stack CRUD"
+    }
+  ]
+}
