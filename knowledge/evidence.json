@@ -1,0 +1,35 @@
+[
+  {
+    "artifact_sha256": "1c87e41fdc7c1bf12f9ebfb87f64ca4591d2e839a3c703bebd11f2f2942d8002",
+    "end_ms": 304000,
+    "evidence_id": "da0ad0a535c9cc219f616b8044705255c55fd927205c6235509a42969199dd6e",
+    "kind": "captions",
+    "locator": "lesson 01 chapter window 00:00:03-00:05:04 (foundations/architecture)",
+    "schema_version": 1,
+    "source_key": "youtube:Ms1jNmZYngQ",
+    "start_ms": 3000,
+    "verification_status": "pending"
+  },
+  {
+    "artifact_sha256": "567d1f44700fe7676f239a8353d03bac0d7e1dda5fbfa899d11629cd5114eadd",
+    "end_ms": null,
+    "evidence_id": "447052db6527e99a2fe34a91a5990a693a66231e1650e5b439cd0df8233965f3",
+    "kind": "repository_code",
+    "locator": "courses/laravel-13-vue-3/knowledge/practices.md row: FormRequest/API Resource",
+    "schema_version": 1,
+    "source_key": "github:micio86dev/freelancedesk-api",
+    "start_ms": null,
+    "verification_status": "pending"
+  },
+  {
+    "artifact_sha256": "567d1f44700fe7676f239a8353d03bac0d7e1dda5fbfa899d11629cd5114eadd",
+    "end_ms": null,
+    "evidence_id": "e27a9d80312b9914060887ba982138977ea3dc0c7f094a750a9d48c2e3a4a298",
+    "kind": "repository_code",
+    "locator": "courses/laravel-13-vue-3/knowledge/practices.md row: service layer",
+    "schema_version": 1,
+    "source_key": "github:micio86dev/freelancedesk-api",
+    "start_ms": null,
+    "verification_status": "pending"
+  }
+]

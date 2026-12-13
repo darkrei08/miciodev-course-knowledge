@@ -2,8 +2,11 @@
 """Validate the multi-course layout of this repository (wave-3 migration).
 
 Checks: catalog vs per-course playlist identity sets, memberships, legacy
-paths removed, and relative markdown links in the index/course files
-resolve. Exit 1 on any failure. Optional `--report PATH` writes JSON.
+paths removed, relative markdown links across ALL *.md files resolve, and
+knowledge/claims.json citations validate via the pinned toolkit
+(media_distill.contracts.validate_claim; CI installs it first, locally set
+PYTHONPATH to a toolkit checkout). Exit 1 on any failure. Optional
+`--report PATH` writes JSON.
 """
 
 import argparse
@@ -67,10 +70,8 @@ def main(argv: list[str] | None = None) -> int:
         if (root / legacy).exists():
             errors.append(f"legacy path still present: {legacy}")
 
-    link_files = [root / "knowledge" / "INDEX.md", root / "README.md"]
-    for course in courses:
-        cid = course["id"]
-        link_files += [root / "courses" / cid / "README.md", root / "courses" / cid / "course-map.md"]
+    link_files = [p for p in sorted(root.rglob("*.md"))
+                  if not (set(p.relative_to(root).parts) & {".git", ".worktrees", "node_modules"})]
     links_checked = 0
     broken: list[str] = []
     for md in link_files:
@@ -88,8 +89,38 @@ def main(argv: list[str] | None = None) -> int:
                 broken.append(f"{md.relative_to(root)} -> {target}")
     errors += [f"broken link: {b}" for b in broken]
 
+    knowledge_report: dict = {"evidence": 0, "claims": 0}
+    evidence_path = root / "knowledge" / "evidence.json"
+    claims_path = root / "knowledge" / "claims.json"
+    if not evidence_path.is_file() or not claims_path.is_file():
+        errors.append("knowledge/evidence.json and knowledge/claims.json are required (MD-KB-01 pilot)")
+    else:
+        try:
+            from media_distill.contracts import validate_claim, validate_evidence
+        except ImportError:
+            errors.append("media_distill not importable: install the pinned toolkit (see .github/workflows/ci.yml) or set PYTHONPATH")
+        else:
+            evidence_list = json.loads(evidence_path.read_text(encoding="utf-8"))
+            claims_list = json.loads(claims_path.read_text(encoding="utf-8"))
+            index: dict[str, dict] = {}
+            for entry in evidence_list if isinstance(evidence_list, list) else []:
+                eid = entry.get("evidence_id") if isinstance(entry, dict) else None
+                if eid in index:
+                    errors.append(f"duplicate evidence_id: {eid}")
+                if isinstance(eid, str):
+                    index[eid] = entry
+                ev_errors = validate_evidence(entry)
+                if ev_errors:
+                    errors.append(f"invalid evidence {eid}: {ev_errors}")
+            knowledge_report = {"evidence": len(index), "claims": len(claims_list) if isinstance(claims_list, list) else 0}
+            for i, claim in enumerate(claims_list if isinstance(claims_list, list) else []):
+                cl_errors = validate_claim(claim, index)
+                if cl_errors:
+                    errors.append(f"invalid claim #{i}: {cl_errors}")
+
     report = {
         "schema_version": 1,
+        "knowledge": knowledge_report,
         "catalog_sources": len(sources),
         "memberships": len(memberships),
         "courses": report_courses,
