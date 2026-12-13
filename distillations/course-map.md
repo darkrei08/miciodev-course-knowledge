@@ -1,21 +1,38 @@
-# Initial course map
+# Course map
 
-**Evidence boundary:** This map is based on the verified playlist metadata and the linked public FreelanceDesk repositories. No course transcript was retrieved. The labels below are therefore metadata- or code-derived observations, not transcript-derived claims.
+**Evidence boundary:** Playlist metadata is verified for all 24 entries. Local Italian captions were retrieved via Pinchflat and distilled locally; per-video notes are transcript-derived but pending human verification. Full transcripts are never redistributed (see `NOTICE.md`).
 
-| Sequence | Metadata-derived focus | Initial map observation | Evidence status |
+| Sequence | Topic | Observation | Evidence status |
 | --- | --- | --- | --- |
-| 01 | Foundations and architecture | Establishes the Laravel API + Vue 3 application context. | Playlist metadata verified; transcript not retrieved |
-| 02 | HTTP/API flow | Follows the route → controller → JSON request path. | Playlist metadata verified; transcript not retrieved |
-| 03 | Database/Eloquent | Introduces migrations, models, and Eloquent. | Playlist metadata verified; transcript not retrieved |
-| 04 | Validation and API resources | Covers REST CRUD structure with FormRequest and API Resource. | Playlist metadata verified; transcript not retrieved |
-| 05–06 | SPA authentication | Moves from Sanctum concepts to login, registration, and logout requests. | Playlist metadata verified; transcript not retrieved |
-| 07–09 | Data safety and domain modeling | Connects ownership isolation, Policies, relationships, enums, and casting. | Playlist metadata verified; transcript not retrieved |
-| 10–11 | Frontend integration and auth | Connects Vue through Axios, Pinia, Sanctum, and route guards. | Playlist metadata verified; transcript not retrieved |
+| 01 | [foundations/architecture](videos/01-foundations-architecture.md) | Establishes the Laravel API + Vue 3 application context. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 02 | [HTTP/API flow](videos/02-http-api-flow.md) | Follows the route to controller to JSON request path. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 03 | [database/Eloquent](videos/03-database-eloquent.md) | Introduces migrations, models, and Eloquent. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 04 | [validation/API resources](videos/04-validation-api-resources.md) | Covers REST CRUD structure with FormRequest and API Resource. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 05 | [SPA auth](videos/05-spa-auth.md) | Introduces Sanctum SPA authentication concepts. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 06 | [auth flow](videos/06-auth-flow.md) | Covers login, registration, and logout requests with FormRequest. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 07 | [ownership/data isolation](videos/07-ownership-data-isolation.md) | Isolates owned records so users cannot read each other's data. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 08 | [authorization](videos/08-authorization.md) | Separates authentication from policy-based authorization. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 09 | [relations/enums/casting](videos/09-relations-enums-casting.md) | Connects Eloquent relationships, PHP enums, and casting. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 10 | [frontend/backend integration](videos/10-frontend-backend-integration.md) | Connects Vue through Axios, Pinia, and Sanctum. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 11 | [frontend auth/route guards](videos/11-frontend-auth-route-guards.md) | Builds Vue login/registration with route guards. | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 12 | [full-stack CRUD](videos/12-full-stack-crud.md) | Title-derived focus: CRUD Full Stack con Vue 3 + Laravel 13 | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 13 | [project listing/API contract](videos/13-project-listing-api-contract.md) | Title-derived focus: Lista progetti e API contract tipizzato in Vue 3 | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 14 | [nested resources](videos/14-nested-resources.md) | Title-derived focus: Task e Nested Resources: relazioni Laravel più complesse | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 15 | [service layer](videos/15-service-layer.md) | Title-derived focus: Costruiamo un TIME TRACKER + Service Layer | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 16 | [domain modeling/money](videos/16-domain-modeling-money.md) | Title-derived focus: Gestiamo le SPESE: Money, Date e Ownership | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 17 | [project page frontend](videos/17-project-page-frontend.md) | Title-derived focus: Pagina progetto completa nel frontend | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 18 | [project development](videos/18-project-development.md) | Title-derived focus: Dashboard: aggregazioni e derived data | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 19 | [project development](videos/19-project-development.md) | Title-derived focus: Preventivi: array validation e DB transaction | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 20 | [project development](videos/20-project-development.md) | Title-derived focus: Costruiamo le FATTURE con Laravel 13 | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 21 | [filters/pagination/query scopes](videos/21-filters-pagination-query-scopes.md) | Title-derived focus: Filtri, search, pagination e query scopes | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 22 | [HTTP/API flow](videos/22-http-api-flow.md) | Title-derived focus: Consolidamento routes in Laravel | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 23 | [project development](videos/23-project-development.md) | Title-derived focus: Feature Test in Laravel | Metadata verified; captions distilled 2026-12-13, notes pending |
+| 24 | [quality gate](videos/24-quality-gate.md) | Title-derived focus: Quality gate frontend e backend | Metadata verified; captions distilled 2026-12-13, notes pending |
 
 ## Code-derived architecture observations
 
-The linked FreelanceDesk repositories provide public code-oriented evidence for a separated Laravel API and Vue frontend, request validation and API resources, policy-based authorization, Sanctum SPA authentication, and Vue Axios/Pinia/Router integration. These observations should not be rewritten as claims about what a video says until a transcript or timestamped review supports them.
+The linked FreelanceDesk repositories provide public code-oriented evidence for a separated Laravel API and Vue frontend, request validation and API resources, policy-based authorization, Sanctum SPA authentication, and Vue Axios/Pinia/Router integration. These observations should not be rewritten as claims about what a video says until a timestamped per-video note supports them.
 
 ## Not yet supported
 
-There are no transcript-derived explanations, quotations, timing claims, or complete lesson notes in this repository. Future per-video notes must use the template and preserve their source timestamps.
+Human-verified transcript claims. Per-video notes in `distillations/videos/` are automated first-pass distillations: timestamps and excerpts come from local captions, confidence is medium, and verification is pending a human reviewer.

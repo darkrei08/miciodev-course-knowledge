@@ -30,3 +30,9 @@
 ## Sources
 
 - `[source URL]`
+## Chapter guide checklist (when promoting to a lesson guide)
+
+- Learning objectives addressed in the guide text.
+- Definitions linked to `distillations/glossary.md` (official-docs verified).
+- Code shown on screen verified against extracted frames, not captions alone.
+- Review questions added by the human reviewer.

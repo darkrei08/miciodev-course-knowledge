@@ -86,5 +86,109 @@
     "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
     "topic": "frontend auth/route guards",
     "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "EB3MgTZ4Sfs",
+    "title": "CRUD Full Stack con Vue 3 + Laravel 13 | Corso #12",
+    "url": "https://www.youtube.com/watch?v=EB3MgTZ4Sfs",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "full-stack CRUD",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "LwX3Qai9DMY",
+    "title": "Lista progetti e API contract tipizzato in Vue 3 | #13",
+    "url": "https://www.youtube.com/watch?v=LwX3Qai9DMY",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "project listing/API contract",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "Wb6hlQIXyhg",
+    "title": "Task e Nested Resources: relazioni Laravel più complesse | #14",
+    "url": "https://www.youtube.com/watch?v=Wb6hlQIXyhg",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "nested resources",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "ITNko0TqbyM",
+    "title": "Costruiamo un TIME TRACKER + Service Layer | Laravel #15",
+    "url": "https://www.youtube.com/watch?v=ITNko0TqbyM",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "service layer",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "sYqrhv2SNo0",
+    "title": "Gestiamo le SPESE: Money, Date e Ownership | Laravel #16",
+    "url": "https://www.youtube.com/watch?v=sYqrhv2SNo0",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "domain modeling/money",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "HGebc9wPdJA",
+    "title": "Pagina progetto completa nel frontend | Vue #16b",
+    "url": "https://www.youtube.com/watch?v=HGebc9wPdJA",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "project page frontend",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "JlT4_V6Me5o",
+    "title": "Dashboard: aggregazioni e derived data | FullStack #17",
+    "url": "https://www.youtube.com/watch?v=JlT4_V6Me5o",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "project development",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "ppPMS0bDEL4",
+    "title": "Preventivi: array validation e DB transaction | Laravel #18",
+    "url": "https://www.youtube.com/watch?v=ppPMS0bDEL4",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "project development",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "iXM52corgFs",
+    "title": "Costruiamo le FATTURE con Laravel 13 | Corso #19",
+    "url": "https://www.youtube.com/watch?v=iXM52corgFs",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "project development",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "KefMiEEONiA",
+    "title": "Filtri, search, pagination e query scopes | Laravel #20",
+    "url": "https://www.youtube.com/watch?v=KefMiEEONiA",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "filters/pagination/query scopes",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "kLE6NQ_j3vo",
+    "title": "Consolidamento routes in Laravel | Lesson #21",
+    "url": "https://www.youtube.com/watch?v=kLE6NQ_j3vo",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "HTTP/API flow",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "51Nr9YOAXdg",
+    "title": "Feature Test in Laravel | Lesson #22",
+    "url": "https://www.youtube.com/watch?v=51Nr9YOAXdg",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "project development",
+    "evidence_status": "metadata-verified"
+  },
+  {
+    "id": "3CODGjWy6x4",
+    "title": "Quality gate frontend e backend | Lesson #23",
+    "url": "https://www.youtube.com/watch?v=3CODGjWy6x4",
+    "source": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
+    "topic": "quality gate",
+    "evidence_status": "metadata-verified"
   }
 ]

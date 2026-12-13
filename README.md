@@ -1,13 +1,16 @@
 # MicioDev course knowledge
 
-A provenance-first index for the MicioDev Laravel 13 + Vue 3 course. The initial dataset records 11 verified playlist entries and cautious metadata/code-derived practices. It does not contain full transcripts.
+A provenance-first index for the MicioDev Laravel 13 + Vue 3 course. The initial dataset records 24 verified playlist entries and cautious metadata/code-derived practices. It does not contain full transcripts.
 
 There is no long-running server to start in this repository. The workflow is local file preparation, optional local transcription, deterministic rendering, and human-reviewed notes.
 
 ## Repository layout
 
-- `sources/playlist.json`: exact 11 video IDs, titles, URLs, topics, and evidence status as a plain JSON array.
+- `sources/playlist.json`: exact 24 video IDs, titles, URLs, topics, and evidence status as a plain JSON array.
 - `distillations/course-map.md`: initial course map, with evidence boundaries stated explicitly.
+- `distillations/videos/`: per-video distillation notes from the template (local captions, pending human verification).
+- `distillations/glossary.md`: course terminology verified against official docs.
+- `distillations/references.md`: prior art integrated into the pipeline (yt-dlp, Whisper/WhisperX, W3C PROV) with adopted/deferred decisions.
 - `distillations/practices.md`: practices supported by public playlist metadata and linked FreelanceDesk repository conventions.
 - `templates/video-distillation.md`: template for future per-video notes.
 - `raw/`, `private/`, `transcripts/`, and `audio/`: local-only locations for source artifacts; all are ignored by Git.
@@ -77,7 +80,7 @@ $env:PYTHONPATH = "$toolkit;$env:PYTHONPATH"
 py -m media_distill --help
 ```
 
-### 3. Validate all 11 playlist entries
+### 3. Validate all 24 playlist entries
 
 `sources/playlist.json` is intentionally a plain array for source fidelity. It is not directly a toolkit manifest: `media_distill validate` requires an object with `source_url` and `videos[]`. Derive an ignored, toolkit-shaped copy locally, then validate that copy:
 
@@ -90,7 +93,7 @@ import json
 from pathlib import Path
 
 entries = json.loads(Path("sources/playlist.json").read_text(encoding="utf-8"))
-assert len(entries) == 11
+assert len(entries) == 24
 manifest = {
     "source_url": entries[0]["source"],
     "videos": [
@@ -115,7 +118,7 @@ import json
 from pathlib import Path
 
 entries = json.loads(Path("sources/playlist.json").read_text(encoding="utf-8"))
-assert len(entries) == 11
+assert len(entries) == 24
 manifest = {
     "source_url": entries[0]["source"],
     "videos": [

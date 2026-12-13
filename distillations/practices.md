@@ -11,6 +11,11 @@ These practices are an initial synthesis of public playlist metadata and convent
 | Isolate owned records so one authenticated user cannot read another user's customers or resources. | [FreelanceDesk API](https://github.com/micio86dev/freelancedesk-api), [Ownership video](https://www.youtube.com/watch?v=3Dpim5Vk9sY) | Code-derived convention plus playlist title/topic metadata; transcript not retrieved. |
 | Keep frontend API state, HTTP calls, and navigation responsibilities explicit with Vue Axios, Pinia, and Router. | [FreelanceDesk frontend](https://github.com/micio86dev/freelancedesk-web), [Vue integration video](https://www.youtube.com/watch?v=sARWP3eIlgA), [Vue auth/route guard video](https://www.youtube.com/watch?v=StJRKILhPIE) | Code-derived convention plus playlist title/topic metadata; transcript not retrieved. |
 
+| Model nested resources explicitly instead of flattening parent-child endpoints. | Task/Nested Resources video (see course map sequence 14) | Playlist title metadata plus locally distilled captions; per-video note pending human verification. |
+| Keep reusable business logic in a service layer instead of controllers. | Time Tracker/Service Layer video (see course map sequence 15) | Playlist title metadata plus locally distilled captions; per-video note pending human verification. |
+| Implement filtering, search, pagination, and query scopes as reusable query building blocks. | Filters/search/pagination/query scopes video (see course map sequence 20) | Playlist title metadata plus locally distilled captions; per-video note pending human verification. |
+| Run an explicit quality gate on frontend and backend before calling a lesson done. | Quality gate video (see course map sequence 23) | Playlist title metadata plus locally distilled captions; per-video note pending human verification. |
+
 ## Verification rule
 
 Before promoting any practice to a transcript-backed lesson, add a per-video note with the exact timestamp, source URL, confidence, and human verification status.
