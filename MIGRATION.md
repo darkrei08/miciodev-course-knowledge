@@ -49,3 +49,19 @@ The remote rename requires explicit operator authorization and is intentionally 
 3. Move `distillations/videos/` to `courses/laravel-13-vue-3/lessons/`, `distillations/practices.md` and `glossary.md` into `knowledge/`, and update the links inventoried above.
 4. Update references to the old repository name in the toolkit README/docs and the media-distill skill.
 5. Re-run toolkit tests including `test_course_migration.py` and a link check; keep `dev`/`master` history intact (rename preserves history).
+
+
+## Wave-3 internal migration (2026-12-13, completed)
+
+- `sources/playlist.json` -> `courses/laravel-13-vue-3/sources/playlist.json` (canonical identity stays in `catalog/sources.json`)
+- `distillations/videos/*.md` -> `courses/laravel-13-vue-3/lessons/` (24 notes, filenames preserved)
+- `distillations/course-map.md` -> `courses/laravel-13-vue-3/course-map.md`; practices/glossary -> `courses/laravel-13-vue-3/knowledge/`
+- `distillations/references.md` stays creator-level research.
+- Machine-readable comparison: `catalog/migration-report.json`. Validate anytime with `python3 scripts/validate-course-repo.py`.
+
+## Remote rename checklist (operator-only, NOT executed)
+
+1. GitHub Settings -> General -> Rename repository: `miciodev-course-knowledge` -> `miciodev-distill` (GitHub redirects web/git URLs).
+2. Update local remotes: `git remote set-url origin https://github.com/darkrei08/miciodev-distill.git`
+3. Update references in toolkit docs/configs and Pinchflat/course-sync settings pointing at the old name.
+4. Re-run `python3 scripts/validate-course-repo.py` and CI on the renamed repo.
