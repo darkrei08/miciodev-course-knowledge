@@ -11,6 +11,7 @@ concurrency:
 jobs:
   distill:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Check out docs repository
         uses: actions/checkout@v4
@@ -37,6 +38,16 @@ jobs:
             exit 1
           fi
           printf '%s' "$COURSE_GATE_JSON" > "$RUNNER_TEMP/course-gate.json"
+      - name: Write YouTube cookies from secret (optional)
+        env:
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+        run: |
+          if [ -n "$YOUTUBE_COOKIES" ]; then
+            printf '%s' "$YOUTUBE_COOKIES" > "$RUNNER_TEMP/yt-cookies.txt"
+            echo "COURSE_COOKIES_PATH=$RUNNER_TEMP/yt-cookies.txt" >> "$GITHUB_ENV"
+          else
+            echo "YOUTUBE_COOKIES secret not set: yt-dlp will likely hit YouTube bot-wall on runner IPs."
+          fi
       - name: Sync and distill course
         env:
           COURSE_ASR_MODEL: small
