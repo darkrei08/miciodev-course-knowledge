@@ -20,6 +20,4 @@ to lesson evidence.
   `media_distill.contracts.validate_claim`; creator attribution only with a
   cited creator-source kind, practices rows stay `inference`.
 - Generated second-brain index: [`../generated/second-brain-index.md`](../generated/second-brain-index.md) (regenerate with `media-distill index <repo>`)
-- Fisco Semplice course: [`../courses/affitti-brevi-fisco/README.md`](../courses/affitti-brevi-fisco/README.md)
-- [affitti-brevi-fisco](../courses/affitti-brevi-fisco/README.md): lessons, practices and glossary under `courses/affitti-brevi-fisco/`.
 - [laravel-13-vue-3](../courses/laravel-13-vue-3/README.md): lessons, practices and glossary under `courses/laravel-13-vue-3/`.

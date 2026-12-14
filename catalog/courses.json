@@ -7,14 +7,6 @@
       "playlist_id": "PLHG2hvLRbYZI",
       "playlist_url": "https://www.youtube.com/playlist?list=PLHG2hvLRbYZI",
       "title": "Laravel 13 + Vue 3 da ZERO"
-    },
-    {
-      "config": "courses/affitti-brevi-fisco/course.json",
-      "creator_id": "fiscosemplice",
-      "id": "affitti-brevi-fisco",
-      "playlist_id": null,
-      "playlist_url": "https://www.youtube.com/@fiscosemplice/streams",
-      "title": "Affitti Brevi, Fisco e Strutture Ricettive (live)"
     }
   ],
   "schema_version": 1
