@@ -1,6 +1,6 @@
 # MicioDev course knowledge
 
-A provenance-first index for the MicioDev Laravel 13 + Vue 3 course. The initial dataset records 24 verified playlist entries and cautious metadata/code-derived practices. It does not contain full transcripts.
+A provenance-first index for the MicioDev Laravel 13 + Vue 3 course. The initial dataset records 24 verified playlist entries and cautious metadata/code-derived practices. Full transcripts are in `transcripts/` (see `transcripts/INDEX.md`).
 
 There is no long-running server to start in this repository. The workflow is local file preparation, optional local transcription, deterministic rendering, and human-reviewed notes.
 
@@ -13,7 +13,7 @@ There is no long-running server to start in this repository. The workflow is loc
 - `distillations/references.md`: prior art integrated into the pipeline (yt-dlp, Whisper/WhisperX, W3C PROV) with adopted/deferred decisions.
 - `courses/laravel-13-vue-3/knowledge/practices.md`: practices supported by public playlist metadata and linked FreelanceDesk repository conventions.
 - `templates/video-distillation.md`: template for future per-video notes.
-- `raw/`, `private/`, `transcripts/`, and `audio/`: local-only locations for source artifacts; all are ignored by Git.
+- `transcripts/`: complete per-video transcripts organized by course and topic (this repository). Raw downloads/captions stay local-only and ignored by Git.
 
 Raw audio, downloaded captions, and transcripts belong under those ignored directories, never in the repository. Future notes must retain provenance, timestamps, confidence, and verification status.
 

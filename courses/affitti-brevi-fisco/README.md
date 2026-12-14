@@ -2,18 +2,22 @@
 
 Creator: Fisco Semplice (`fiscosemplice`, YouTube channel
 `UCP0WErg2LNL1K_S9eI9QoQA`). Source tab:
-https://www.youtube.com/@fiscosemplice/streams — 99 live
-sessions catalogued by public metadata only (titles/URLs/durations).
+https://www.youtube.com/@fiscosemplice/streams
 
-Status: **discovered**. Nothing has been downloaded or transcribed yet.
-Acquisition and distillation require a WF-10 rights gate record
-(`intended_use` acquisition/publication, deny-by-default) executed
-local-first; CI for this repository is validation-only. Topics covered by
-the live sessions include short-term rentals taxation, forfettario regime,
-cedolare secca, tourist subletting, property management, platform
-commissions (Airbnb/Booking) and Q&A sessions.
+Status: **transcribed (2026 scope)**. Catalogo completo: 99 live (2024-2026).
+Ambito di questa release: **solo live 2026** — 31 live + 1 short (32 video confermati in inventario
+Pinchflat il 2026-12-14, 32 trascrizioni complete generate da audio ASR whisper.cpp Vulkan con
+riparazione terminologica; 5 video con ASR sparse usano caption YouTube deduplicate come fonte
+primaria, dichiarate in provenienza).
 
-Catalogued entries: 99 (positions are stream-list membership,
-not lesson identity). Per-video notes will appear in `lessons/` only after
-gated local acquisition and distillation; practices/glossary in
-`knowledge/` stay empty until transcript-backed evidence exists.
+## Argomenti (2026)
+
+Vedi `knowledge/practices.md` per il raggruppamento e `transcripts/affitti-brevi-fisco/` per
+le trascrizioni complete per argomento (`seventy`/`q-and-a-fisco` raccoglie i Q&A generici).
+Glossario verificato su fonti ufficiali: `knowledge/glossary.md`.
+Panoramica documentale: `docs/overview-2026.md`.
+Procedura di qualità caption-vs-ASR: `docs/transcript-quality-2026.md`.
+
+Catalogo anni precedenti (2024: 27, 2025: 40): file media non scaricati da Pinchflat in questa
+release; esclusi per scelta di scope 2026-only. Lezioni distillate in `lessons/` restano
+pending human review.

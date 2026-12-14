@@ -2,7 +2,9 @@
 raw/
 private/
 artifacts/
-transcripts/
+# Complete transcripts are published organized by course/topic (md only); raw media/captions stay ignored below.
+!transcripts/
+!transcripts/**/*.md
 audio/
 *.mp3
 *.mp4
